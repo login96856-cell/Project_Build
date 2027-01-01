@@ -1,0 +1,3 @@
+class SearchRepositoryImpl {
+  const SearchRepositoryImpl();
+}

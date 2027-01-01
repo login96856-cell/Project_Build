@@ -1,0 +1,3 @@
+class StringExtensions {
+  const StringExtensions();
+}

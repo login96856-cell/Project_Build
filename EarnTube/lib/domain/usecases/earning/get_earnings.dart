@@ -1,0 +1,3 @@
+class GetEarnings {
+  const GetEarnings();
+}

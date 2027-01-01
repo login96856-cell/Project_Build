@@ -1,0 +1,3 @@
+class Injection {
+  const Injection();
+}

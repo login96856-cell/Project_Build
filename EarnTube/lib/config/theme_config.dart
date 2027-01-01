@@ -1,0 +1,3 @@
+class ThemeConfig {
+  const ThemeConfig();
+}

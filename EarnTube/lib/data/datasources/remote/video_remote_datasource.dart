@@ -1,0 +1,3 @@
+class VideoRemoteDatasource {
+  const VideoRemoteDatasource();
+}

@@ -1,0 +1,3 @@
+class WithdrawalRepository {
+  const WithdrawalRepository();
+}

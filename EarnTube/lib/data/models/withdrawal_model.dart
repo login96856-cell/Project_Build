@@ -1,0 +1,3 @@
+class WithdrawalModel {
+  const WithdrawalModel();
+}

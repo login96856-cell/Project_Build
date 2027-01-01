@@ -1,0 +1,3 @@
+class EarningRemoteDatasource {
+  const EarningRemoteDatasource();
+}

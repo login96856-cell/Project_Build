@@ -1,0 +1,3 @@
+class Register {
+  const Register();
+}

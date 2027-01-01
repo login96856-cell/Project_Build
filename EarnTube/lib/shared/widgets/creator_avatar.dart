@@ -1,0 +1,3 @@
+class CreatorAvatar {
+  const CreatorAvatar();
+}

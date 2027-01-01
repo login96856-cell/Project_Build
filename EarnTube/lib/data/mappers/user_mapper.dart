@@ -1,0 +1,3 @@
+class UserMapper {
+  const UserMapper();
+}

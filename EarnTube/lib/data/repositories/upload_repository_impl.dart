@@ -1,0 +1,3 @@
+class UploadRepositoryImpl {
+  const UploadRepositoryImpl();
+}

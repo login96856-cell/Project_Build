@@ -1,0 +1,3 @@
+class SearchContent {
+  const SearchContent();
+}

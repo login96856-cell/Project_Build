@@ -1,0 +1,3 @@
+class LoadingIndicator {
+  const LoadingIndicator();
+}

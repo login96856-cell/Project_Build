@@ -1,0 +1,3 @@
+class Earning {
+  const Earning();
+}

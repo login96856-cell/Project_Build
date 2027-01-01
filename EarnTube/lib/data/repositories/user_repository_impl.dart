@@ -1,0 +1,3 @@
+class UserRepositoryImpl {
+  const UserRepositoryImpl();
+}
