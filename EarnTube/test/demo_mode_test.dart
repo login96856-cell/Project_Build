@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:earntube/services/api_service.dart';
-import 'package:earntube/services/auth_storage.dart';
+import 'package:earntube/features/legacy/services/api_service.dart';
+import 'package:earntube/features/legacy/services/auth_storage.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

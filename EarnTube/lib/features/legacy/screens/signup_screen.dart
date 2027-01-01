@@ -1,7 +1,7 @@
 // dart, flutter, lib/screens/signup_screen.dart
 import 'package:flutter/material.dart';
 import 'package:lottie/lottie.dart';
-import '../main.dart';
+import '../../../main.dart';
 import '../services/api_service.dart';
 import '../services/auth_storage.dart';
 import '../theme/app_theme.dart';

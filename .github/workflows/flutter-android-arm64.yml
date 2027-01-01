@@ -88,7 +88,7 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
 
-          video = Path("lib/models/video.dart")
+          video = Path("lib/features/legacy/models/video.dart")
           source = video.read_text()
           old = "    required this.title,\n    required this.thumbnailUrl,"
           new = "    required this.title,\n    required this.description,\n    required this.thumbnailUrl,"
@@ -99,8 +99,8 @@ jobs:
           video.write_text(source)
 
           for name, widget in (
-              ("lib/screens/earn_screen.dart", "EarningsSkeleton"),
-              ("lib/screens/profile_screen.dart", "ProfileSkeleton"),
+              ("lib/features/legacy/screens/earn_screen.dart", "EarningsSkeleton"),
+              ("lib/features/legacy/screens/profile_screen.dart", "ProfileSkeleton"),
           ):
               path = Path(name)
               source = path.read_text()

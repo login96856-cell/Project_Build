@@ -4,10 +4,12 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:earntube/screens/login_screen.dart';
-import 'package:earntube/screens/splash_screen.dart';
-import 'package:earntube/screens/signup_screen.dart';
-import 'package:earntube/theme/app_theme.dart';
+import 'package:earntube/features/legacy/screens/login_screen.dart';
+import 'package:earntube/features/legacy/screens/splash_screen.dart';
+import 'package:earntube/features/legacy/screens/signup_screen.dart';
+import 'package:earntube/features/legacy/services/api_service.dart';
+import 'package:earntube/features/legacy/theme/app_theme.dart';
+import 'package:earntube/main.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -102,5 +104,38 @@ void main() {
       await tester.tap(find.text('OK'));
       await tester.pumpAndSettle();
     }
+  });
+
+  testWidgets('main navigation has the five required destinations', (
+    tester,
+  ) async {
+    ApiService.isDemoMode = true;
+    addTearDown(() => ApiService.isDemoMode = false);
+
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: EarnTubeTheme.light(),
+        home: const RootShell(),
+      ),
+    );
+
+    final destinations = tester
+        .widgetList<NavigationDestination>(
+          find.byType(NavigationDestination),
+        )
+        .toList();
+    expect(
+      destinations.map((destination) => destination.label).toList(),
+      ['Home', 'Shorts', 'Create', 'Earning', 'You'],
+    );
+
+    tester
+        .widget<NavigationBar>(find.byType(NavigationBar))
+        .onDestinationSelected(3);
+    await tester.pump();
+    expect(
+      tester.widget<NavigationBar>(find.byType(NavigationBar)).selectedIndex,
+      3,
+    );
   });
 }

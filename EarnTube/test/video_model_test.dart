@@ -1,4 +1,4 @@
-import 'package:earntube/models/video.dart';
+import 'package:earntube/features/legacy/models/video.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

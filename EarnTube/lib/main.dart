@@ -1,10 +1,12 @@
 // dart, flutter, lib/main.dart, target: android/ios client for laravel-backed video app
 import 'dart:io';
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:image_picker/image_picker.dart';
 import 'features/legacy/screens/home_screen.dart';
 import 'features/legacy/screens/shorts_screen.dart';
 import 'features/legacy/screens/create_screen.dart';
+import 'features/legacy/screens/earn_screen.dart';
 import 'features/legacy/screens/login_screen.dart';
 import 'features/legacy/screens/profile_screen.dart';
 import 'features/legacy/screens/splash_screen.dart';
@@ -15,7 +17,11 @@ import 'features/legacy/widgets/speed_dial_fab.dart';
 
 final GlobalKey<NavigatorState> rootNavigatorKey = GlobalKey<NavigatorState>();
 
-void main() => runApp(const EarnTube());
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await ThemeModeStore.load();
+  runApp(const ProviderScope(child: EarnTube()));
+}
 
 class EarnTube extends StatefulWidget {
   const EarnTube({super.key});
@@ -30,7 +36,6 @@ class _EarnTubeState extends State<EarnTube> {
   @override
   void initState() {
     super.initState();
-    ThemeModeStore.load();
     ApiService.sessionExpired.addListener(_onSessionExpired);
   }
 
@@ -83,12 +88,15 @@ class RootShell extends StatefulWidget {
 class _RootShellState extends State<RootShell> {
   int _index = 0;
   bool _dialOpen = false;
+  final Set<int> _visitedTabs = {0};
 
   List<Widget> get _screens => [
         const HomeScreen(),
-        ShortsScreen(isActive: _index == 1),
-        const HomeScreen(initialSection: 'Subscriptions', showCategories: false),
-        const ProfileScreen(),
+        _visitedTabs.contains(1)
+            ? ShortsScreen(isActive: _index == 1)
+            : const SizedBox.shrink(),
+        _visitedTabs.contains(3) ? const EarnScreen() : const SizedBox.shrink(),
+        _visitedTabs.contains(4) ? const ProfileScreen() : const SizedBox.shrink(),
       ];
 
   void _onTap(int i) {
@@ -98,6 +106,7 @@ class _RootShellState extends State<RootShell> {
     }
     setState(() {
       _index = i;
+      _visitedTabs.add(i);
       _dialOpen = false;
     });
   }
@@ -151,11 +160,19 @@ class _RootShellState extends State<RootShell> {
         ],
       ),
       bottomNavigationBar: NavigationBar(
-        selectedIndex: _index,
+        selectedIndex: _dialOpen ? 2 : _index,
         onDestinationSelected: _onTap,
         destinations: [
-          const NavigationDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home), label: 'Home'),
-          const NavigationDestination(icon: Icon(Icons.play_circle_outline), selectedIcon: Icon(Icons.play_circle), label: 'Shorts'),
+          const NavigationDestination(
+            icon: Icon(Icons.home_outlined),
+            selectedIcon: Icon(Icons.home),
+            label: 'Home',
+          ),
+          const NavigationDestination(
+            icon: Icon(Icons.play_circle_outline),
+            selectedIcon: Icon(Icons.play_circle),
+            label: 'Shorts',
+          ),
           NavigationDestination(
             icon: AnimatedRotation(
               turns: _dialOpen ? 0.125 : 0,
@@ -165,8 +182,16 @@ class _RootShellState extends State<RootShell> {
             selectedIcon: const Icon(Icons.add_circle),
             label: 'Create',
           ),
-          const NavigationDestination(icon: Icon(Icons.subscriptions_outlined), selectedIcon: Icon(Icons.subscriptions), label: 'Subscriptions'),
-          const NavigationDestination(icon: Icon(Icons.person_outline), selectedIcon: Icon(Icons.person), label: 'You'),
+          const NavigationDestination(
+            icon: Icon(Icons.account_balance_wallet_outlined),
+            selectedIcon: Icon(Icons.account_balance_wallet),
+            label: 'Earning',
+          ),
+          const NavigationDestination(
+            icon: Icon(Icons.person_outline),
+            selectedIcon: Icon(Icons.person),
+            label: 'You',
+          ),
         ],
       ),
     );

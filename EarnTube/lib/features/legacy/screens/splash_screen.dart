@@ -9,7 +9,7 @@ import '../services/auth_storage.dart';
 import '../widgets/app_logo.dart';
 import '../widgets/app_dialogs.dart';
 import 'login_screen.dart';
-import '../main.dart';
+import '../../../main.dart';
 
 class SplashScreen extends StatefulWidget {
   final Future<bool> Function()? internetCheck;

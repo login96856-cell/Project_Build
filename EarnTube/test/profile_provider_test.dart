@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:earntube/providers/profile_provider.dart';
-import 'package:earntube/services/api_service.dart';
+import 'package:earntube/features/legacy/providers/profile_provider.dart';
+import 'package:earntube/features/legacy/services/api_service.dart';
 
 void main() {
   test('profile provider loads and refreshes demo profile data', () async {
