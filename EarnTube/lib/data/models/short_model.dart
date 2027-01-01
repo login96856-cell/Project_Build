@@ -1,0 +1,3 @@
+class ShortModel {
+  const ShortModel();
+}

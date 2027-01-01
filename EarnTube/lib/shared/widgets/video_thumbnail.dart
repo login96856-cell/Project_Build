@@ -1,0 +1,3 @@
+class VideoThumbnail {
+  const VideoThumbnail();
+}

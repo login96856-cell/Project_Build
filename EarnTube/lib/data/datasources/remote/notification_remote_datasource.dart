@@ -1,0 +1,3 @@
+class NotificationRemoteDatasource {
+  const NotificationRemoteDatasource();
+}

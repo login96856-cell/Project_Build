@@ -1,0 +1,3 @@
+class ShortsRepositoryImpl {
+  const ShortsRepositoryImpl();
+}

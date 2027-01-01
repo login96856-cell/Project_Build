@@ -1,0 +1,3 @@
+class SearchHistoryLocalDatasource {
+  const SearchHistoryLocalDatasource();
+}

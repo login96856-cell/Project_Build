@@ -1,0 +1,3 @@
+class ShortsRemoteDatasource {
+  const ShortsRemoteDatasource();
+}

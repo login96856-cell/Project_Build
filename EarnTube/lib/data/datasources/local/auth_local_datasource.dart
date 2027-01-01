@@ -1,0 +1,3 @@
+class AuthLocalDatasource {
+  const AuthLocalDatasource();
+}

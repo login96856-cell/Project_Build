@@ -1,0 +1,3 @@
+class UploadRemoteDatasource {
+  const UploadRemoteDatasource();
+}

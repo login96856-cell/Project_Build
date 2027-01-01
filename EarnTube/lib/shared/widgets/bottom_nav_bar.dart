@@ -1,0 +1,3 @@
+class BottomNavBar {
+  const BottomNavBar();
+}

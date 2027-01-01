@@ -1,0 +1,3 @@
+class LikeVideo {
+  const LikeVideo();
+}

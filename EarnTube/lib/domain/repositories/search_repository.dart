@@ -1,0 +1,3 @@
+class SearchRepository {
+  const SearchRepository();
+}

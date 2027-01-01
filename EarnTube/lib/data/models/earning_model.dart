@@ -1,0 +1,3 @@
+class EarningModel {
+  const EarningModel();
+}

@@ -1,0 +1,3 @@
+class UserRemoteDatasource {
+  const UserRemoteDatasource();
+}

@@ -1,0 +1,3 @@
+class CommentModel {
+  const CommentModel();
+}
