@@ -1,3 +1,0 @@
-class VideoMapper {
-  const VideoMapper();
-}

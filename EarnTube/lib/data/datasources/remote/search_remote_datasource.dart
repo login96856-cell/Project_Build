@@ -1,3 +1,0 @@
-class SearchRemoteDatasource {
-  const SearchRemoteDatasource();
-}

@@ -1,3 +1,0 @@
-class NotificationRepositoryImpl {
-  const NotificationRepositoryImpl();
-}

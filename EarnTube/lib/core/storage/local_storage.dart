@@ -1,3 +1,0 @@
-class LocalStorage {
-  const LocalStorage();
-}

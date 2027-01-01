@@ -1,3 +1,0 @@
-class Formatters {
-  const Formatters();
-}

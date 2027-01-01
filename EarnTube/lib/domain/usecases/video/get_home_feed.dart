@@ -1,3 +1,0 @@
-class GetHomeFeed {
-  const GetHomeFeed();
-}

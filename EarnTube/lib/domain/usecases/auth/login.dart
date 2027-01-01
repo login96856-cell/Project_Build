@@ -1,3 +1,0 @@
-class Login {
-  const Login();
-}

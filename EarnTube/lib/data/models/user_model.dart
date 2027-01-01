@@ -1,3 +1,0 @@
-class UserModel {
-  const UserModel();
-}

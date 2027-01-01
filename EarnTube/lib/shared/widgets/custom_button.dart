@@ -1,3 +1,0 @@
-class CustomButton {
-  const CustomButton();
-}

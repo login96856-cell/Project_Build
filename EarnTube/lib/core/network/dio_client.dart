@@ -1,3 +1,0 @@
-class DioClient {
-  const DioClient();
-}

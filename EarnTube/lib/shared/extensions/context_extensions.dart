@@ -1,3 +1,0 @@
-class ContextExtensions {
-  const ContextExtensions();
-}

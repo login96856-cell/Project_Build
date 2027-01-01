@@ -1,3 +1,0 @@
-class UploadRepository {
-  const UploadRepository();
-}

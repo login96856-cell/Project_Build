@@ -1,3 +1,0 @@
-class VideoLocalDatasource {
-  const VideoLocalDatasource();
-}

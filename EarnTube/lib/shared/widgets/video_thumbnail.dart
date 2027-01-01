@@ -1,3 +1,0 @@
-class VideoThumbnail {
-  const VideoThumbnail();
-}

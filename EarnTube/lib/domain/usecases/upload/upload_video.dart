@@ -1,3 +1,0 @@
-class UploadVideo {
-  const UploadVideo();
-}

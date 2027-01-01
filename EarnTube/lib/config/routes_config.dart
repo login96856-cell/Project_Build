@@ -1,3 +1,0 @@
-class RoutesConfig {
-  const RoutesConfig();
-}

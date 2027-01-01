@@ -1,3 +1,0 @@
-class DraftLocalDatasource {
-  const DraftLocalDatasource();
-}

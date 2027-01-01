@@ -1,3 +1,0 @@
-class StringExtensions {
-  const StringExtensions();
-}

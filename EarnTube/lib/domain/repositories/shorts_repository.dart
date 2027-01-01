@@ -1,3 +1,0 @@
-class ShortsRepository {
-  const ShortsRepository();
-}

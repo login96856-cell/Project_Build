@@ -1,3 +1,0 @@
-class Short {
-  const Short();
-}

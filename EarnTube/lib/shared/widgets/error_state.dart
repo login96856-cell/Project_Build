@@ -1,3 +1,0 @@
-class ErrorState {
-  const ErrorState();
-}

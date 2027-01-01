@@ -1,3 +1,0 @@
-class EarningRepositoryImpl {
-  const EarningRepositoryImpl();
-}

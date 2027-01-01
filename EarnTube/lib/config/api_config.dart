@@ -1,3 +1,0 @@
-class ApiConfig {
-  const ApiConfig();
-}

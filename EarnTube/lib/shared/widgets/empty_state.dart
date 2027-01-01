@@ -1,3 +1,0 @@
-class EmptyState {
-  const EmptyState();
-}

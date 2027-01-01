@@ -1,3 +1,0 @@
-class AuthRepositoryImpl {
-  const AuthRepositoryImpl();
-}

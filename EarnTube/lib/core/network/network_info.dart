@@ -1,3 +1,0 @@
-class NetworkInfo {
-  const NetworkInfo();
-}

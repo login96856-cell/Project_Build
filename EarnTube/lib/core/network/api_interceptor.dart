@@ -1,3 +1,0 @@
-class ApiInterceptor {
-  const ApiInterceptor();
-}

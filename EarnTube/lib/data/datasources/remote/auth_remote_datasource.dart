@@ -1,3 +1,0 @@
-class AuthRemoteDatasource {
-  const AuthRemoteDatasource();
-}

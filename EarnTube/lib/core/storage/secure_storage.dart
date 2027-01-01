@@ -1,3 +1,0 @@
-class SecureStorage {
-  const SecureStorage();
-}

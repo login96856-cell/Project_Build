@@ -1,3 +1,0 @@
-class AppStrings {
-  const AppStrings();
-}

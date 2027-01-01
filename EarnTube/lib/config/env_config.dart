@@ -1,3 +1,0 @@
-class EnvConfig {
-  const EnvConfig();
-}

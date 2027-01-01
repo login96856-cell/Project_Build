@@ -1,3 +1,0 @@
-class GetVideoDetails {
-  const GetVideoDetails();
-}

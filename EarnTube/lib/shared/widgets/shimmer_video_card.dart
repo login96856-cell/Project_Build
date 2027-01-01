@@ -1,3 +1,0 @@
-class ShimmerVideoCard {
-  const ShimmerVideoCard();
-}

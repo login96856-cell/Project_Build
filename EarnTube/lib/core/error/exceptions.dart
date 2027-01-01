@@ -1,3 +1,0 @@
-class Exceptions {
-  const Exceptions();
-}

@@ -1,3 +1,0 @@
-class RequestWithdrawal {
-  const RequestWithdrawal();
-}

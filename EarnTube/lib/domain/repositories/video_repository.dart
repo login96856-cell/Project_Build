@@ -1,3 +1,0 @@
-class VideoRepository {
-  const VideoRepository();
-}
