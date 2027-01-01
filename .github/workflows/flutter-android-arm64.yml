@@ -115,7 +115,9 @@ jobs:
           test_file = Path("test/widget_test.dart")
           if test_file.exists():
               source = test_file.read_text()
-              source = source.replace("import 'package:flutter/material.dart';\n", "", 1)
+              material_symbols = ("MaterialApp(", "Scaffold(", "SafeArea(")
+              if not any(symbol in source for symbol in material_symbols):
+                  source = source.replace("import 'package:flutter/material.dart';\n", "", 1)
               test_file.write_text(source)
           PY
 
